@@ -24,4 +24,14 @@
 
 ---
 
+## ☕ Support & Sponsorship / 贊助支持
+
+If my free engineering tools help your workflow, feel free to support ongoing development:  
+如果這些免費工程工具對您的工作有所幫助，歡迎請作者喝杯咖啡支持持續更新！
+
+[![Donate via PayPal](https://img.shields.io/badge/PayPal-paypal.me%2Ftrain7chw-00457C?style=flat-square&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/train7chw)
+[![透過歐付寶贊助](https://img.shields.io/badge/%E6%AD%90%E4%BB%98%E5%AF%B6%20OPay-%E8%B4%8A%E5%8A%A9%E6%94%AF%E6%8C%81-FF6B00?style=flat-square)](https://p.opay.tw/STnvX)
+
+---
+
 *More free, portable engineering utilities are in development — stay tuned!*
