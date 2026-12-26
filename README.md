@@ -20,7 +20,7 @@
 - **Full ANSI / VT100 Color Terminal**: Bright Colors, 256-Color, 24-bit TrueColor pixel rendering, flicker-free in-place refresh.
 - **All-in-One Debug Tools**: 24 Macros with Auto-CRC, Large File Sender, **Modbus RTU**, **TX/RX Stress Test**, **Automation Script Console**, **Record & Replay**, **4-CH Live Data Plotting**, **CRC / Checksum Analyzer**, and **4-Port Logic & Timing Analyzer**.
 
-👉 **[Download SerialTT](https://github.com/train7-chw/SerialTT/releases/latest)** | **[Documentation & Screenshots](https://github.com/train7-chw/SerialTT)** | **[GitHub Pages](https://train7-chw.github.io/SerialTT/)**
+👉 **[Download SerialTT](https://github.com/train7-chw/SerialTT/releases/latest)** | **[Documentation & Screenshots](https://github.com/train7-chw/SerialTT)** | **[简体中文说明 (串口调试助手)](https://github.com/train7-chw/SerialTT/blob/main/README_zh-CN.md)** | **[GitHub Pages](https://train7-chw.github.io/SerialTT/)**
 
 ---
 
